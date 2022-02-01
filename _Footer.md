@@ -1,6 +1,6 @@
 # Group 3
 
-## Members
+### Members
 * Jack Maloney
 * Dhruv Patel
 * Trey Fullwood
