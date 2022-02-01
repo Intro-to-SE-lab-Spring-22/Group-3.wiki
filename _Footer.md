@@ -1,7 +1,7 @@
 # Group 3
 
 ## Members
-* Jack Maloney - 
-* Dhruv Patel - 
-* Trey Fullwood - 
-* Cooper Earls - 
+* Jack Maloney - jackrmaloney
+* Dhruv Patel - dhruv4999
+* Trey Fullwood - TurtleSenju
+* Cooper Earls - Bruvce
