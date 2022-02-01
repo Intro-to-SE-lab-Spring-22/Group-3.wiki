@@ -6,9 +6,9 @@
 * **Trey Fullwood** - TurtleSenju
 * **Cooper Earls** - Bruvce
 
-##Project
+## Project
 
 
-##Functionality
+## Functionality
 
-##Links
+## Links
