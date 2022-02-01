@@ -2,6 +2,6 @@
 
 ## Members
 * **Jack Maloney** - jackrmaloney
-* Dhruv Patel - dhruv4999
-* Trey Fullwood - TurtleSenju
-* Cooper Earls - Bruvce
+* **Dhruv Patel** - dhruv4999
+* **Trey Fullwood** - TurtleSenju
+* **Cooper Earls** - Bruvce
