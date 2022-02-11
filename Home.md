@@ -12,9 +12,10 @@
 * Other Languages: - TBD
 
 ## Project Description
-A Facebook style social media app that allows users to engage and interact with friends and the community. _<Future updates to this section pending>_
+A Facebook style social media app that allows users to engage and interact with friends and the community. _Future updates to this section PENDING_
 
 ## Features?
-_<Future updates to this section pending>_
+_Future updates to this section PENDING_
 
 ## Links
+_Future updates to this section PENDING_
