@@ -9,13 +9,15 @@
 ## Languages:
 * HTML
 * CSS
-* Other Languages: - TBD
+* JavaScript
 
 ## Project Description
 A Facebook style social media app that allows users to engage and interact with friends and the community. _Future updates to this section PENDING_
 
-## Features?
-_Future updates to this section PENDING_
+## Features
+* Login
+* Make a Post
+* Logout
 
 ## Links
-_Future updates to this section PENDING_
+[GitBook](https://facebook-website-5f1ab.web.app/)
